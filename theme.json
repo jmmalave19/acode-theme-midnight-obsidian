@@ -1,0 +1,211 @@
+{
+  "name": "Midnight Obsidian",
+  "author": "Independent Creator",
+  "price": 0,
+  "description": "Deep OLED blacks with sleek cyan and indigo accents for zero-distraction mobile coding.",
+  "isDark": true,
+  "primaryColor": "#38bdf8",
+  "header": {
+    "background": "#0d1322",
+    "titleColor": "#f8fafc",
+    "subtitleColor": "#94a3b8",
+    "iconColor": "#cbd5e1",
+    "borderColor": "#1e293b",
+    "height": 48,
+    "sidebarToggleBackground": "transparent",
+    "sidebarToggleIconColor": "#cbd5e1",
+    "sidebarToggleActiveBackground": "#1e293b",
+    "sidebarToggleActiveIconColor": "#38bdf8",
+    "sidebarToggleBorderRadius": 8,
+    "sidebarToggleSize": 34,
+    "sidebarToggleIconSize": 18,
+    "sidebarTogglePadding": 6,
+    "sidebarToggleMarginX": 0,
+    "sidebarToggleBorderWidth": 0,
+    "sidebarToggleBorderStyle": "none",
+    "sidebarToggleBorderColor": "#1e293b",
+    "sidebarToggleActiveBorderColor": "#38bdf8",
+    "sidebarToggleIconStyle": "default",
+    "sidebarToggleActiveRotation": 0,
+    "sidebarToggleActiveScale": 1,
+    "sidebarToggleTransitionMs": 180,
+    "sidebarToggleOpacity": 1,
+    "sidebarToggleShadowEnabled": false,
+    "sidebarToggleShadowColor": "#38bdf8",
+    "sidebarToggleShadowBlur": 10,
+    "sidebarToggleBackdropBlur": 0
+  },
+  "activeFilesBar": {
+    "background": "#0d1322",
+    "activeTabBackground": "#131c31",
+    "inactiveTabBackground": "#090d16",
+    "activeTabText": "#38bdf8",
+    "inactiveTabText": "#94a3b8",
+    "activeTabBorder": "#38bdf8",
+    "borderBottom": "#1e293b",
+    "style": "pill",
+    "showCloseButton": true,
+    "showFileIcons": true,
+    "tabHeight": 40,
+    "tabFontSize": 12,
+    "tabPadding": 12
+  },
+  "sidebar": {
+    "background": "#0b101d",
+    "headerBackground": "#0d1322",
+    "textColor": "#cbd5e1",
+    "textMuted": "#64748b",
+    "hoverBackground": "#131c31",
+    "activeItemBackground": "#1e293b",
+    "activeItemText": "#38bdf8",
+    "borderColor": "#1e293b",
+    "borderWidth": 1,
+    "borderStyle": "solid",
+    "borderRadius": 14,
+    "iconTint": "#38bdf8",
+    "folderColor": "#fbbf24",
+    "iconPack": "bootstrap-icons",
+    "iconColorMode": "semantic",
+    "iconSize": 16,
+    "showTreeLines": true,
+    "width": 270,
+    "style": "floating-island",
+    "position": "left",
+    "verticalMode": "full",
+    "floatingOffset": 10,
+    "backdropBlur": 12,
+    "backgroundOpacity": 0.92,
+    "overlayMode": "both",
+    "overlayColor": "#000000",
+    "overlayOpacity": 0.45,
+    "overlayBlur": 4,
+    "transitionEffect": "spring-pop",
+    "transitionDuration": 280,
+    "navBackground": "#080c16",
+    "navIconColor": "#64748b",
+    "navActiveBackground": "#0284c7",
+    "navActiveIconColor": "#ffffff"
+  },
+  "editor": {
+    "background": "#090d16",
+    "foreground": "#f8fafc",
+    "selection": "#1d365d",
+    "lineNumbers": "#475569",
+    "activeLine": "#0f172a",
+    "cursor": "#38bdf8",
+    "fontSize": 13,
+    "lineHeight": 1.6,
+    "textShadow": {
+      "enabled": false,
+      "color": "#38bdf8",
+      "opacity": 0.35,
+      "blur": 8,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "syntaxShadows": {
+      "keyword": {
+        "enabled": false
+      },
+      "string": {
+        "enabled": false
+      },
+      "comment": {
+        "enabled": false
+      },
+      "function": {
+        "enabled": false
+      },
+      "number": {
+        "enabled": false
+      },
+      "variable": {
+        "enabled": false
+      },
+      "operator": {
+        "enabled": false
+      },
+      "type": {
+        "enabled": false
+      }
+    },
+    "syntaxShadowOpacity": 0.6,
+    "syntax": {
+      "keyword": "#38bdf8",
+      "string": "#34d399",
+      "comment": "#64748b",
+      "function": "#c084fc",
+      "number": "#fbbf24",
+      "variable": "#f472b6",
+      "operator": "#e2e8f0",
+      "type": "#38bdf8"
+    }
+  },
+  "quickTools": {
+    "visible": true,
+    "height": 36,
+    "background": "#0d1322",
+    "buttonBackground": "#131c31",
+    "textColor": "#94a3b8",
+    "accentTextColor": "#38bdf8",
+    "borderColor": "#1e293b"
+  },
+  "ui": {
+    "popupBackground": "#0f1626",
+    "popupText": "#e2e8f0",
+    "popupActiveBackground": "#1e293b",
+    "popupBorderColor": "#1e293b",
+    "borderWidth": 1,
+    "borderStyle": "solid",
+    "buttonBackground": "#38bdf8",
+    "buttonText": "#090d16",
+    "buttonActiveBackground": "#0ea5e9",
+    "scrollbarColor": "#334155",
+    "errorColor": "#f87171",
+    "linkColor": "#38bdf8",
+    "cornerRadius": 14,
+    "backdropBlur": 10,
+    "backgroundOpacity": 0.9,
+    "overlayMode": "both",
+    "overlayColor": "#000000",
+    "overlayOpacity": 0.55,
+    "overlayBlur": 6
+  },
+  "shadows": {
+    "enabled": true,
+    "preset": "floating",
+    "color": "#000000",
+    "opacity": 0.65,
+    "blur": 46,
+    "spread": -10,
+    "offsetX": 0,
+    "offsetY": 22,
+    "applyToSidebar": true,
+    "applyToWindows": true,
+    "applyToHeader": false,
+    "applyToTabs": false
+  },
+  "terminal": {
+    "background": "#090d16",
+    "foreground": "#f8fafc",
+    "cursor": "#38bdf8",
+    "cursorAccent": "#090d16",
+    "selectionBackground": "#1d365d",
+    "black": "#2a2e36",
+    "red": "#f87171",
+    "green": "#34d399",
+    "yellow": "#fbbf24",
+    "blue": "#38bdf8",
+    "magenta": "#c084fc",
+    "cyan": "#38bdf8",
+    "white": "#d2d4d7",
+    "brightBlack": "#64748b",
+    "brightRed": "#fa9090",
+    "brightGreen": "#61ddaf",
+    "brightYellow": "#fccd54",
+    "brightBlue": "#64ccfa",
+    "brightMagenta": "#ce9ffd",
+    "brightCyan": "#64ccfa",
+    "brightWhite": "#fafbfd"
+  }
+}
